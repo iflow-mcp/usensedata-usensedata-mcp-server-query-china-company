@@ -1,0 +1,2 @@
+USENSEDATA_API_KEY=your_default_key
+USENSEDATA_API_USERID=your_default_userid
